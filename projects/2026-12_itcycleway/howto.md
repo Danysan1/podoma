@@ -8,6 +8,6 @@ Per chi mappa, un riassunto veloce con le docs per approfondire:
 * superficie: [`surface=*`](https://wiki.openstreetmap.org/wiki/Key:surface) (`asphalt`, `concrete`, `paving_stones`, `compacted`)
 * limiti: `maxspeed=*` sul singolo tratto, sempre, e [`zone:maxspeed=IT:30`](https://wiki.openstreetmap.org/wiki/IT:Key:zone:maxspeed) dove c'è una Zona 30 segnalata
 * illuminazione: `lit=yes/no`, da rilevare di sera
-* nei changeset: `source=survey` o `source=photo`, insieme a `#nicebike`
+* nei changeset: `source=survey` o `source=photo`, insieme a `#progettodelmese`
 
 Non sapete da dove partire per controllare i percorsi specifici? Partite vicino a: cimiteri, stazioni per il trasporto pubblico, ospedali, scuole ed altri istituti, centri commerciali. E non dimenticate attraversamenti e incroci.

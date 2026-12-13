@@ -8,7 +8,8 @@
 	"end_date": "2027-03-01",
 	"use_soft_dates": true,
 	"links": {
-		"osmwiki": "https://wiki.openstreetmap.org/wiki/IT:Italia/Progetto_del_Mese/2026"
+		"osmwiki": "https://wiki.openstreetmap.org/wiki/IT:Italia/Progetto_del_Mese/2026",
+		"osmforum": "https://community.openstreetmap.org/t/progetto-di-dicembre-sicurezza-ciclisti-e-pedoni/150855"
 	},
 	"database": {
 		"osmium_tag_filter": "w/highway=cycleway w/highway=footway w/bicycle=designated",
