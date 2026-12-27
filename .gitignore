@@ -8,3 +8,4 @@
 /osmium
 /launcher.sh
 **/*.log
+**/.DS_Store

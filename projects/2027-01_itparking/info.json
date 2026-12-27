@@ -1,0 +1,92 @@
+{
+	"id": 129,
+	"name": "2027-01_itparking",
+	"title": "Parcheggi (biciclette, moto e auto)",
+	"start_date": "2026-12-01",
+	"soft_start_date": "2027-01-01",
+	"soft_end_date": "2027-02-01",
+	"end_date": "2027-04-01",
+	"use_soft_dates": true,
+	"links": {
+		"osmwiki": "https://wiki.openstreetmap.org/wiki/IT:Italia/Progetto_del_Mese/2027",
+		"osmforum": "https://community.openstreetmap.org/t/proposte-per-il-progetto-di-gennaio/150227"
+	},
+	"database": {
+		"osmium_tag_filter": "nw/amenity=parking nw/amenity=motorcycle_parking nw/amenity=bicycle_parking",
+		"imposm": {
+			"types": [
+				"point",
+				"polygon"
+			],
+			"mapping": {
+				"amenity": [
+					"parking",
+					"motorcycle_parking",
+					"bicycle_parking"
+				]
+			}
+		}
+	},
+	"datasources": [
+		{
+			"source": "osm",
+			"name": "Parcheggi in OSM",
+			"description": "Questo parcheggio esiste già in OSM. Puoi completare o modificare le sue informazioni se necessario."
+		},
+		{
+			"source": "background",
+			"tiles": "mapillary",
+			"name": "Immagini stradali (Mapillary)",
+			"icon": "picture"
+		},
+		{
+			"source": "background",
+			"tiles": "panoramax",
+			"name": "Immagini stradali (Panoramax)",
+			"icon": "picture"
+		},
+		{
+			"source": "stats"
+		}
+	],
+	"statistics": {
+		"count": true,
+		"length": false,
+		"feature_name": "parcheggi",
+		"points": {
+			"add": 3,
+			"edit": 1,
+			"note": 1
+		}
+	},
+	"editors": {
+		"all": {
+			"comment": "Aggiunta parcheggi",
+			"hashtags": "progettodelmese"
+		},
+		"pdm": {
+			"fields": [
+				{ "type": "hidden", "tags": { "source": "*" } },
+				{ "type": "select", "name": "Tipo di parcheggio", "tag": "_select1", "values": [
+					{ "l": "Biciclette", "tags": { "amenity": "bicycle_parking" } },
+					{ "l": "Moto e scooter", "tags": { "amenity": "motorcycle_parking" } },
+					{ "l": "Auto", "tags": { "amenity": "parking" } }
+				] },
+				{ "type": "number", "name": "Numero di posti", "tag": "capacity", "help": "https://wiki.openstreetmap.org/wiki/IT:Key:capacity", "optional": true },
+				{ "type": "select", "name": "Accesso", "tag": "access", "help": "https://wiki.openstreetmap.org/wiki/IT:Key:access", "optional": true, "values": [
+					{ "v": "yes", "l": "Pubblico" },
+					{ "v": "customers", "l": "Riservato ai clienti" },
+					{ "v": "permissive", "l": "Privato ma aperto a tutti" },
+					{ "v": "private", "l": "Privato" }
+				] },
+				{ "type": "3states", "name": "A pagamento", "tag": "fee", "help": "https://wiki.openstreetmap.org/wiki/IT:Key:fee" },
+				{ "type": "3states", "name": "Coperto", "tag": "covered", "help": "https://wiki.openstreetmap.org/wiki/IT:Key:covered" },
+				{ "type": "textarea", "name": "Altre informazioni", "tag": "note", "help": "https://wiki.openstreetmap.org/wiki/IT:Key:note", "optional": true }
+			],
+			"title": {
+				"add": "Aggiungi un parcheggio mancante",
+				"edit": "Completa questo parcheggio"
+			}
+		}
+	}
+}
